@@ -1,0 +1,17 @@
+.header {
+    font-weight: bold;
+    font-size: 33px;
+    font-family: Playwrite US Trad;
+    color: rgb(235, 235, 235);
+    display: flex;
+    justify-content: center;
+}
+
+body {
+   background: linear-gradient(to bottom, #000000ee 0%, rgba(0,0,0,0) 30%);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-color: #717171;
+}
+
+
